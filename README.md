@@ -1,36 +1,31 @@
-# 🏫 Homeroom — Learn American K–12
+# Homeroom
 
-> *Learn what every American learns, from kindergarten to 12th grade.*
+A self-paced introduction to nine subjects from US elementary, middle, and high school. Designed for adult learners, Homeroom pairs short lessons with quizzes and spaced review.
 
-A personal, English-only study app that teaches the **full US K-12 curriculum** — the academic and cultural knowledge American students pick up across Elementary, Middle, and High School. Built for an adult who wants systematic common ground with Americans (great prep for immigration / naturalization).
+[Try Homeroom](https://homeroom-orcin.vercel.app) · [Browse the curriculum](data/manifest.js) · [Review scheduling](js/srs.js)
 
-## What's inside
+## Subjects and lessons
 
 - **9 subjects** spanning all three school stages (Elementary K–5, Middle 6–8, High 9–12):
   - 🏛️ Social Studies — US history, civics, the Constitution, geography, economics
   - 📖 English Language Arts — reading, grammar, the American literary canon
   - 🧭 Life Skills & Civic Readiness — money, taxes, US systems, daily etiquette
-  - 🔢 Mathematics — counting through calculus (the real US course sequence)
+  - 🔢 Mathematics — counting through calculus
   - 🔬 Science — life / earth / physical → Biology, Chemistry, Physics (NGSS)
-  - 🗣️ World Languages — beginner Spanish (the language US students study most)
+  - 🗣️ World Languages — beginner Spanish
   - 💻 Computer Science — digital literacy, safety, intro coding
   - 💪 Health & PE — nutrition, body, mental health, US sports culture
   - 🎨 The Arts — visual art, music theory, American genres (jazz, Broadway)
 - **169 lessons**, each with a learning goal, a short readable lesson, key terms, and a 4-question quiz.
 - **676 quiz questions** and **898 key terms**.
 
-## How the learning flow is designed
+## Study flow
 
-The flow is built on four evidence-based habits:
+Choose a lesson, answer four questions, and revisit key terms in a Leitner review deck. Completed lessons count toward a daily streak. The Today tab suggests the next lesson.
 
-1. **Bite-sized lessons (~8 min)** — low friction, easy to start daily.
-2. **Active recall** — every lesson ends with a quiz instead of passive reading.
-3. **Spaced repetition** — finished lessons feed their key terms into a Leitner-style review deck that resurfaces cards right before you'd forget them.
-4. **Daily check-in + streak** — one finished lesson keeps your streak alive; the Today tab always points to your next recommended lesson so you never have to decide what to do.
+For a focus on everyday life in the US, start with Social Studies, English Language Arts, and Life Skills.
 
-Subjects are ordered for an immigrating adult: **Social Studies, ELA, and Life Skills first** (fastest cultural fluency), then the universal academics.
-
-## Tech
+## Architecture
 
 Zero-build static site — plain HTML/CSS/JS. Progress is stored in `localStorage` on the device. No backend, no account needed.
 
@@ -46,7 +41,7 @@ js/app.js                              # router
 ## Run locally
 
 ```bash
-npx serve .        # or: python3 -m http.server 8080
+python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
 ## Deploy (Vercel)
